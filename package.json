@@ -1,0 +1,13 @@
+{
+  "name": "ai-content-generator-root",
+  "version": "1.0.0",
+  "description": "AI Content Generator - Root workspace",
+  "scripts": {
+    "dev": "cd backend && npm run dev",
+    "start": "cd backend && npm start",
+    "install-all": "cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": ["openai", "content", "generator"],
+  "license": "MIT"
+}
+
